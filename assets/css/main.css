@@ -2263,6 +2263,8 @@
 		padding: 3em;
 	}
 
+	.box img { max-width: 100%; }
+
 		.box > :last-child {
 			margin-bottom: 0;
 		}
